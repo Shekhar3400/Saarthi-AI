@@ -1,0 +1,8 @@
+*
+!.gitignore
+!app.py
+!engine.py
+!setup.py
+!test_saarthi.py
+!README.md
+!Start Saarthi.cmd
